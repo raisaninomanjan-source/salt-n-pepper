@@ -1,0 +1,12 @@
+import puppeteer from "puppeteer-core";
+const EDGE = "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const browser = await puppeteer.launch({ executablePath: EDGE, headless: true, args: ["--no-sandbox"] });
+const page = await browser.newPage();
+const msgs = [];
+page.on("console", (m) => { if (m.type() === "error" || m.type() === "warning") msgs.push(`[${m.type()}] ${m.text()}`); });
+page.on("pageerror", (e) => msgs.push("[pageerror] " + e.message));
+await page.goto(process.argv[2] || "http://localhost:3001/", { waitUntil: "networkidle2", timeout: 60000 });
+await wait(3000);
+console.log(msgs.length ? msgs.join("\n---\n") : "no console errors/warnings");
+await browser.close();

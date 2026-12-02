@@ -1,0 +1,142 @@
+{
+  "https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css": {
+    "file": "cdn.jsdelivr.net_npm_bootstrap_5.3.7_dist_css_bootstrap.min.css",
+    "type": "text/css",
+    "bytes": 232018
+  },
+  "https://kit.fontawesome.com/9aded8b196.js": {
+    "file": "kit.fontawesome.com_9aded8b196.js",
+    "type": "text/javascript",
+    "bytes": 16569
+  },
+  "https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css": {
+    "file": "cdn-uicons.flaticon.com_uicons-solid-rounded_css_uicons-solid-rounded.css",
+    "type": "text/css",
+    "bytes": 147171
+  },
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css": {
+    "file": "cdnjs.cloudflare.com_ajax_libs_font-awesome_6.5.0_css_all.min.css",
+    "type": "text/css",
+    "bytes": 102526
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/css/free.min.css?token=9aded8b196": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_css_free.min.css_token_9aded8b196",
+    "type": "text/css",
+    "bytes": 73986
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/css/free-v5-font-face.min.css?token=9aded8b196": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_css_free-v5-font-face.min.css_token_9aded8b196",
+    "type": "text/css",
+    "bytes": 823
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/css/free-v4-font-face.min.css?token=9aded8b196": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_css_free-v4-font-face.min.css_token_9aded8b196",
+    "type": "text/css",
+    "bytes": 1775
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/css/free-v4-shims.min.css?token=9aded8b196": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_css_free-v4-shims.min.css_token_9aded8b196",
+    "type": "text/css",
+    "bytes": 21210
+  },
+  "https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js": {
+    "file": "cdn.jsdelivr.net_npm_bootstrap_5.3.7_dist_js_bootstrap.bundle.min.js",
+    "type": "application/javascript",
+    "bytes": 80821
+  },
+  "https://cdn-uicons.flaticon.com/uicons-solid-rounded/webfonts/uicons-solid-rounded.eot": {
+    "file": "cdn-uicons.flaticon.com_uicons-solid-rounded_webfonts_uicons-solid-rounded.eot",
+    "type": "font/woff",
+    "bytes": 532648
+  },
+  "https://cdn-uicons.flaticon.com/uicons-solid-rounded/webfonts/uicons-solid-rounded.woff2": {
+    "file": "cdn-uicons.flaticon.com_uicons-solid-rounded_webfonts_uicons-solid-rounded.woff2",
+    "type": "font/woff2",
+    "bytes": 192384
+  },
+  "https://cdn-uicons.flaticon.com/uicons-solid-rounded/webfonts/uicons-solid-rounded.woff": {
+    "file": "cdn-uicons.flaticon.com_uicons-solid-rounded_webfonts_uicons-solid-rounded.woff",
+    "type": "font/woff",
+    "bytes": 252324
+  },
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-brands-400.woff2": {
+    "file": "cdnjs.cloudflare.com_ajax_libs_font-awesome_6.5.0_webfonts_fa-brands-400.woff2",
+    "type": "font/woff2",
+    "bytes": 116672
+  },
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-brands-400.ttf": {
+    "file": "cdnjs.cloudflare.com_ajax_libs_font-awesome_6.5.0_webfonts_fa-brands-400.ttf",
+    "type": "font/woff",
+    "bytes": 206480
+  },
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-regular-400.woff2": {
+    "file": "cdnjs.cloudflare.com_ajax_libs_font-awesome_6.5.0_webfonts_fa-regular-400.woff2",
+    "type": "font/woff2",
+    "bytes": 25480
+  },
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-regular-400.ttf": {
+    "file": "cdnjs.cloudflare.com_ajax_libs_font-awesome_6.5.0_webfonts_fa-regular-400.ttf",
+    "type": "font/woff",
+    "bytes": 68060
+  },
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-solid-900.woff2": {
+    "file": "cdnjs.cloudflare.com_ajax_libs_font-awesome_6.5.0_webfonts_fa-solid-900.woff2",
+    "type": "font/woff2",
+    "bytes": 156532
+  },
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-solid-900.ttf": {
+    "file": "cdnjs.cloudflare.com_ajax_libs_font-awesome_6.5.0_webfonts_fa-solid-900.ttf",
+    "type": "font/woff",
+    "bytes": 419780
+  },
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-v4compatibility.woff2": {
+    "file": "cdnjs.cloudflare.com_ajax_libs_font-awesome_6.5.0_webfonts_fa-v4compatibility.woff2",
+    "type": "font/woff2",
+    "bytes": 4796
+  },
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/webfonts/fa-v4compatibility.ttf": {
+    "file": "cdnjs.cloudflare.com_ajax_libs_font-awesome_6.5.0_webfonts_fa-v4compatibility.ttf",
+    "type": "font/woff",
+    "bytes": 10832
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/webfonts/free-fa-brands-400.woff2": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_webfonts_free-fa-brands-400.woff2",
+    "type": "font/woff2",
+    "bytes": 118696
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/webfonts/free-fa-brands-400.ttf": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_webfonts_free-fa-brands-400.ttf",
+    "type": "font/woff",
+    "bytes": 210792
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/webfonts/free-fa-regular-400.woff2": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_webfonts_free-fa-regular-400.woff2",
+    "type": "font/woff2",
+    "bytes": 25476
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/webfonts/free-fa-regular-400.ttf": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_webfonts_free-fa-regular-400.ttf",
+    "type": "font/woff",
+    "bytes": 68064
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/webfonts/free-fa-solid-900.woff2": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_webfonts_free-fa-solid-900.woff2",
+    "type": "font/woff2",
+    "bytes": 158212
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/webfonts/free-fa-solid-900.ttf": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_webfonts_free-fa-solid-900.ttf",
+    "type": "font/woff",
+    "bytes": 426112
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/webfonts/free-fa-v4compatibility.woff2": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_webfonts_free-fa-v4compatibility.woff2",
+    "type": "font/woff2",
+    "bytes": 4804
+  },
+  "https://ka-f.fontawesome.com/releases/v6.7.2/webfonts/free-fa-v4compatibility.ttf": {
+    "file": "ka-f.fontawesome.com_releases_v6.7.2_webfonts_free-fa-v4compatibility.ttf",
+    "type": "font/woff",
+    "bytes": 10836
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "salt-npepper-next",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check:modules": "node tools/check-modules.mjs"
+  },
+  "dependencies": {
+    "framer-motion": "^12.23.12",
+    "next": "^15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.19.0"
+  }
+}
